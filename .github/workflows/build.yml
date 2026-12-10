@@ -12,6 +12,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: DebloatApp/DebloatApp
     steps:
       - uses: actions/checkout@v4
 
@@ -33,4 +36,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Debloat-apk
-          path: Debloat.apk
+          path: DebloatApp/DebloatApp/Debloat.apk
